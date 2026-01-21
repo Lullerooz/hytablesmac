@@ -1,0 +1,18 @@
+jobs:
+  - id: miner
+    display: "Miner"
+    description: "Earn money by breaking blocks."
+    rate: 0.10
+    aliases: ["mine", "mining"]
+
+  - id: builder
+    display: "Builder"
+    description: "Earn money by placing blocks."
+    rate: 0.15
+    aliases: ["build", "construction"]
+
+  - id: explorer
+    display: "Traveler"
+    description: "Earn money by walking around the map."
+    rate: 0.05
+    aliases: ["travel", "walker"]

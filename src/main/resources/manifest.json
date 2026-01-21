@@ -1,0 +1,12 @@
+{
+  "Group": "dev.hytables",
+  "Name": "HyTables",
+  "Version": "1.0.0",
+  "Description": "HyTables core plugin",
+  "Main": "dev.hytable.hytables.hytables",
+  "IncludesAssetPack": true,
+  "Dependencies": {
+    "Hytale:ServerManager": ">=1.0.0",
+    "Hytale:ProjectileModule": ">=1.0.0"
+  }
+}
